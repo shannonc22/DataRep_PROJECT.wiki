@@ -4,7 +4,7 @@ This is where you can keep track of all the books you wish to read.
 
 This app has 4 pages: Home, About, Add Books & To Be Read List.
 
-The home page includes an introduction and an embedded book review YouTube video.
+The home page includes an introduction, the current time and an embedded book review YouTube video.
 If you want to be redirected to the home page, click 'Home' or the emoji of books in the nav bar.
 
 The About Page contains instructions on how to use the app.
